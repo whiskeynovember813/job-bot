@@ -4,6 +4,7 @@ import asyncio
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
+# adds discord func
 import discord
 
 
